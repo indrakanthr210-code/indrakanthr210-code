@@ -11,11 +11,11 @@ Hands-on Data Engineer with 5+ years of experience building, optimizing and supp
 - DataOps: GitHub, Jenkins, JFrog Artifactory, YAML, Splunk, CloudWatch
 
 ## Portfolio
-- [Transaction Data Lakehouse](https://github.com/indrakanthr210-code/transaction-data-lakehouse) — local Python/SQL prototype using synthetic data; validation, deduplication, reconciliation and repeat-safe ingestion. Cloud deployment is planned.
+- [Transaction Data Lakehouse](https://github.com/indrakanthr210-code/transaction-data-lakehouse) — local Python/SQL prototype using synthetic data; validation, deduplication, reconciliation and repeat-safe ingestion. [Verified CI run](https://github.com/indrakanthr210-code/transaction-data-lakehouse/actions/runs/50123962787). Cloud deployment is planned.
 - Data Engineering CI/CD and DataOps — planned.
 - Streaming Event Ingestion — planned.
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/indrakanth18/) | [Portfolio website source](https://github.com/indrakanthr210-code/indrakanthr210-code.github.io)
+[LinkedIn](https://www.linkedin.com/in/indrakanth18/) | [Live portfolio](https://indrakanthr210-code.github.io/)
 
 Portfolio demos are independent, AI-assisted learning projects using synthetic data, not employer code or customer records.
